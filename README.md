@@ -153,7 +153,7 @@ streamlit run app.py
 #### Mac/Linux
 ```bash
 # 1. Clone repository
-git clone <your-repo-url>
+git clone  https://github.com/surabhi-chandrakant/math-mentor.git
 cd math-mentor
 
 # 2. Run setup script
