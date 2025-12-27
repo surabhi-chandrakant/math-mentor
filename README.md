@@ -6,8 +6,8 @@
 [![Python](https://img.shields.io/badge/Python-3.8+-blue?style=flat&logo=python&logoColor=white)](https://python.org)
 [![Gemini](https://img.shields.io/badge/Gemini_2.5_Flash-4285F4?style=flat&logo=google&logoColor=white)](https://ai.google.dev)
 
-**Live Demo**: [Insert your deployed URL here]  
-**Demo Video**: [Insert your video link here]
+**Live Demo**: [https://math-mentor.streamlit.app/]  
+**Demo Video**: [Insert your video link here]   I will upload soon , i am getting 'google.api_core.exceptions.ResourceExhausted' error
 
 ---
 
