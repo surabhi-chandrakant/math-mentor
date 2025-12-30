@@ -7,7 +7,7 @@
 [![Gemini](https://img.shields.io/badge/Gemini_2.5_Flash-4285F4?style=flat&logo=google&logoColor=white)](https://ai.google.dev)
 
 **Live Demo**: [https://math-mentor.streamlit.app/]  
-**Demo Video**: [Insert your video link here]   I will upload soon , i am getting 'google.api_core.exceptions.ResourceExhausted' error
+**Demo Video**: [https://drive.google.com/file/d/160qpNx04Ciiek3I-YiiW6UvGux8SZKkG/view?usp=sharing]   
 
 ---
 
